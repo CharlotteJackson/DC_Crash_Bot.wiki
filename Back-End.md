@@ -1,3 +1,3 @@
-About
-Contributor guidelines
-Resources
+About  
+Contributor guidelines  
+Resources  
