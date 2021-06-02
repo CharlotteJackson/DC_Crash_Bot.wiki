@@ -1,11 +1,11 @@
 **Tracks**  
 * Back End  
-* Data Visualization  
+* Data Visualization
 * Tools  
 **Resources**  
 * Contributor Guidelines  
 * Architecture & Data Flow Diagrams  
-* Project Management  
+* Project Management
 **More info**  
 * Press  
 * Related Projects  
