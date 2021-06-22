@@ -3,7 +3,7 @@
 * [Data Visualization & Analysis](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Data-Visualization)
 * [Applications](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Applications)  
 **Resources**  
-* How To
+* [How To](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/How-To)
 * Data Sources
 * Architecture & Data Flow Diagrams  
 * Contributor Guidelines  
