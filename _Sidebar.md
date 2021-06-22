@@ -1,7 +1,7 @@
 **Tracks**  
 * [Back End](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Back-End) 
 * [Data Visualization & Analysis](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Data-Visualization)
-* [Applications]
+* [Applications]  
 **Resources**  
 * How To
 * Data Sources
