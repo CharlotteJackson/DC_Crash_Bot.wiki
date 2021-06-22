@@ -7,7 +7,7 @@
 * [Data Sources](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Data-Sources)
 * [Architecture & Data Flow Diagrams](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Architecture-&-Data-Flow-Diagrams)
 * [Brainstorming](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Brainstorming)
-* Contributor Guidelines  
+* [Contributor Guidelines](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Contributor-Guidelines)  
 * Project Management
 * Worknight Notes
 ### **More info**  
