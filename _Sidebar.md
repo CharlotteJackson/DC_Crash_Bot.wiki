@@ -8,7 +8,7 @@
 * [Architecture & Data Flow Diagrams](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Architecture-&-Data-Flow-Diagrams)
 * [Brainstorming](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Brainstorming)
 * [Contributor Guidelines](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Contributor-Guidelines)  
-* Project Management
+* [Project Management](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Project-Management)
 * Worknight Notes
 ### **More info**  
 * Press  
