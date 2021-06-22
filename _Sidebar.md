@@ -1,11 +1,14 @@
 **Tracks**  
 * [Back End](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Back-End) 
-* [Data Visualization](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Data-Visualization)
-* Tools  
+* [Data Visualization & Analysis](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Data-Visualization)
+* [Applications]
 **Resources**  
-* Contributor Guidelines  
+* How To
+* Data Sources
 * Architecture & Data Flow Diagrams  
+* Contributor Guidelines  
 * Project Management
 **More info**  
 * Press  
+* Further Reading
 * Related Projects  
