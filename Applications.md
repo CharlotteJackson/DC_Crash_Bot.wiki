@@ -1,3 +1,3 @@
 # Summary  
-# Contributory Guidelines  
+# Contributor Guidelines  
 # Quick Links  
