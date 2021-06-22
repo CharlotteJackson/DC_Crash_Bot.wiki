@@ -1,13 +1,15 @@
-### # **Tracks**  
+### **Tracks**  
 * [Back End](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Back-End) 
 * [Data Visualization & Analysis](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Data-Visualization)
 * [Applications](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Applications)  
 ### **Resources**  
 * [How To](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/How-To)
 * [Data Sources](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Data-Sources)
-* Architecture & Data Flow Diagrams  
+* Architecture & Data Flow Diagrams
+* Brainstorming  
 * Contributor Guidelines  
 * Project Management
+* Worknight Notes
 ### **More info**  
 * Press  
 * Further Reading
