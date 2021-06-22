@@ -5,7 +5,7 @@
 ### **Resources**  
 * [How To](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/How-To)
 * [Data Sources](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Data-Sources)
-* Architecture & Data Flow Diagrams
+* [Architecture & Data Flow Diagrams](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Architecture-&-Data-Flow-Diagrams)
 * Brainstorming  
 * Contributor Guidelines  
 * Project Management
