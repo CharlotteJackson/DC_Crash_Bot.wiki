@@ -13,4 +13,4 @@
 ### **More info**  
 * Press  
 * Further Reading
-* Related Projects  
+* [Related Projects](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Related-Projects)  
