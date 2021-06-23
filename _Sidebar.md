@@ -11,6 +11,6 @@
 * [Project Management](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Project-Management)
 * [Worknight Notes](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Worknight-Notes)
 ### **More info**  
-* Press  
+* [Press](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Press)
 * [Further Reading](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Further-Reading)
 * [Related Projects](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Related-Projects)  
