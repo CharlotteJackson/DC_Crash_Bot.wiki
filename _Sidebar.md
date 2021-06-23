@@ -9,7 +9,7 @@
 * [Brainstorming](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Brainstorming)
 * [Contributor Guidelines](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Contributor-Guidelines)  
 * [Project Management](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Project-Management)
-* Worknight Notes
+* [Worknight Notes](https://github.com/CharlotteJackson/DC_Crash_Bot/wiki/Worknight-Notes)
 ### **More info**  
 * Press  
 * Further Reading
